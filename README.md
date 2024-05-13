@@ -1,5 +1,7 @@
 <a name="readme-top"></a>
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework1/blob/main/chatBot.PNG)
+
 # CS 3230 Assignment #1
 
 Goal: write a simple program in a legit Java dev environment.

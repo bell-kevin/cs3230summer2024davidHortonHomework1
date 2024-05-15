@@ -1,6 +1,12 @@
 <a name="readme-top"></a>
 
+Visual Studio Code
+
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework1/blob/main/chatBot.PNG)
+
+IntelliJ IDEA Ultimate Edition
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework1/blob/main/Screenshot%20from%202024-05-14%2022-18-03.png)
 
 # CS 3230 Assignment #1
 

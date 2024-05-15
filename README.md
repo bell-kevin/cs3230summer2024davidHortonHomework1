@@ -14,6 +14,8 @@ IntelliJ IDEA Ultimate Edition
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework1/blob/main/Screenshot%20from%202024-05-14%2022-18-03.png)
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework1/blob/main/Screenshot%20from%202024-05-14%2022-36-35.png)
+
 # CS 3230 Assignment #1
 
 Goal: write a simple program in a legit Java dev environment.

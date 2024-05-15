@@ -23,13 +23,12 @@ public class ChatBot {
 
     public void startChat() {
         Scanner scanner = new Scanner(System.in);
-        String question;
 
         System.out.println("Hello! Ask me a question or press 'q' to quit.");
 
         while (true) {
             System.out.print("You: ");
-            question = scanner.nextLine();
+            String question = scanner.nextLine();
 
             if ("q".equalsIgnoreCase(question)) {
                 System.out.println("Goodbye!");

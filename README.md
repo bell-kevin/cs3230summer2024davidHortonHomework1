@@ -1,8 +1,14 @@
 <a name="readme-top"></a>
 
+Attempt 1
+
 Visual Studio Code
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework1/blob/main/chatBot.PNG)
+
+Attempt 2
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework1/blob/main/Screenshot%20from%202024-05-14%2022-26-16.png)
 
 IntelliJ IDEA Ultimate Edition
 
